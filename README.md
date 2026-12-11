@@ -1,16 +1,85 @@
-## Hi there 👋
-
 <!--
-**premsagarrh-finhub/premsagarrh-finhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  HOW TO USE THIS FILE
+  1. Create a PUBLIC repo named exactly the same as your GitHub username (e.g. github.com/premheroor/premheroor).
+  2. Paste this file in as README.md. It then shows at the top of your GitHub profile.
+  3. Replace YOUR-USERNAME and YOUR-LINKEDIN below.
+  4. Only list projects that are live. Move a row out of the "coming next" comment once the repo exists.
 -->
+
+# Hi, I'm Premsagar 👋
+
+### FP&A & Financial Analyst who automates the boring parts of finance
+
+I build the models, dashboards and automations that sit behind month-end, forecasting and investment decisions, then I use AI and code to make them run faster without losing accuracy.
+
+**ACCA (part-qualified) · CA Finalist · MSc Banking & Finance, Queen Mary University of London · London, UK**
+
+---
+
+## 🧰 What I build
+
+| Area | What that looks like |
+|---|---|
+| 📊 **Financial & business modelling** | Scenario models, unit economics, contribution-margin waterfalls, breakeven and payback analysis |
+| 📅 **Month-end close** | Accruals and OpEx provisions, prepayments, journal templates, close checklists |
+| 🔁 **Reconciliations** | Bank, intercompany and balance-sheet recs with automated matching and exception flags |
+| 💷 **Cash flow** | 13-week cash forecasts, funding requirement, working capital drivers |
+| 📈 **Power BI dashboards** | Management packs, budget vs actual, AR/AP ageing, KPI scorecards |
+| 🤖 **AI-assisted finance** | First-draft variance commentary, Python and Power Query automation, with every output checked against the ledger |
+
+---
+
+## ⭐ Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**Cohort Unit Economics & Scenario Model**](https://github.com/YOUR-USERNAME/cohort-unit-economics-model) | Feasibility model with 3 scenarios, CM1→CM3→EBITDA waterfall, 24-month cash flow, payback month and an EBITDA sensitivity grid. Built from a real investment case I modelled for a new business line. |
+
+<!-- COMING NEXT: move each row up into the table above once the repo is live
+| [**Month-End Close Toolkit**](https://github.com/YOUR-USERNAME/month-end-close-toolkit) | Python + Excel: accruals/OpEx provision calculator from PO and GRN data, prepayment schedule, close checklist tracker |
+| [**Bank Reconciliation Automation**](https://github.com/YOUR-USERNAME/bank-reconciliation-automation) | Python script that matches bank vs ledger (exact, amount+date window, fuzzy reference), outputs exceptions report |
+| [**FP&A Power BI Dashboard**](https://github.com/YOUR-USERNAME/fpa-powerbi-dashboard) | Budget vs actual, rolling forecast and variance drill-down on synthetic data, with DAX measures documented |
+| [**13-Week Cash Flow Forecast**](https://github.com/YOUR-USERNAME/13-week-cash-flow) | Receipts and payments forecast with AR/AP ageing drivers and covenant headroom |
+| [**AI Variance Commentary**](https://github.com/YOUR-USERNAME/ai-variance-commentary) | Turns a budget vs actual table into first-draft management commentary, with a reconciliation check so no figure is invented |
+-->
+
+---
+
+## 🛠️ Toolkit
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=microsoft&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+<!-- Only keep Python / SQL badges once you have at least one repo using them. -->
+
+---
+
+## 💼 Track record
+
+- Built the finance function from scratch at a UK logistics start-up: revenue, AR/AP and payroll dashboards, budgets, forecasts and the founders' management pack
+- Feasibility model for a new business vertical where stress testing **cut the payback period by 15%**
+- Revenue assurance review that **reduced leakage by 4% a year**
+- Led a tax case that **removed ~95% of a ~£450k demand**
+- 20+ IFRS statutory and internal audits, plus SOX testing for a global FMCG client
+
+## 🔒 How I use AI in finance
+
+AI drafts, I verify. No confidential data goes into public tools, every number is reconciled back to source, and all examples in these repos use synthetic or anonymised data.
+
+---
+
+## 📫 Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-premsagar.rh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:premsagar.rh@gmail.com)
+
+*Open to FP&A, Financial Analyst, Management Accountant and Commercial Finance roles in London.*
