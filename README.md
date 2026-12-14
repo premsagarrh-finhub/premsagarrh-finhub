@@ -1,11 +1,3 @@
-<!--
-  HOW TO USE THIS FILE
-  1. Create a PUBLIC repo named exactly the same as your GitHub username (e.g. github.com/premheroor/premheroor).
-  2. Paste this file in as README.md. It then shows at the top of your GitHub profile.
-  3. Replace YOUR-USERNAME and YOUR-LINKEDIN below.
-  4. Only list projects that are live. Move a row out of the "coming next" comment once the repo exists.
--->
-
 # Hi, I'm Premsagar 👋
 
 ### FP&A & Financial Analyst who automates the boring parts of finance
@@ -33,14 +25,14 @@ I build the models, dashboards and automations that sit behind month-end, foreca
 
 | Project | What it shows |
 |---|---|
-| [**Cohort Unit Economics & Scenario Model**](https://github.com/YOUR-USERNAME/cohort-unit-economics-model) | Feasibility model with 3 scenarios, CM1→CM3→EBITDA waterfall, 24-month cash flow, payback month and an EBITDA sensitivity grid. Built from a real investment case I modelled for a new business line. |
+| [**Cohort Unit Economics & Scenario Model**](https://github.com/premsagarrh-finhub/cohort-unit-economics-model) | Feasibility model: 3 scenarios, CM1→CM3→EBITDA waterfall, cash flow, sensitivity grid, plus a stress test (6 shocks + combined downside) and a payback reduction strategy that cuts cash payback by 51%. Built from a real investment case I modelled for a new business line. |
 
 <!-- COMING NEXT: move each row up into the table above once the repo is live
-| [**Month-End Close Toolkit**](https://github.com/YOUR-USERNAME/month-end-close-toolkit) | Python + Excel: accruals/OpEx provision calculator from PO and GRN data, prepayment schedule, close checklist tracker |
-| [**Bank Reconciliation Automation**](https://github.com/YOUR-USERNAME/bank-reconciliation-automation) | Python script that matches bank vs ledger (exact, amount+date window, fuzzy reference), outputs exceptions report |
-| [**FP&A Power BI Dashboard**](https://github.com/YOUR-USERNAME/fpa-powerbi-dashboard) | Budget vs actual, rolling forecast and variance drill-down on synthetic data, with DAX measures documented |
-| [**13-Week Cash Flow Forecast**](https://github.com/YOUR-USERNAME/13-week-cash-flow) | Receipts and payments forecast with AR/AP ageing drivers and covenant headroom |
-| [**AI Variance Commentary**](https://github.com/YOUR-USERNAME/ai-variance-commentary) | Turns a budget vs actual table into first-draft management commentary, with a reconciliation check so no figure is invented |
+| [**Month-End Close Toolkit**](https://github.com/premsagarrh-finhub/month-end-close-toolkit) | Python + Excel: accruals/OpEx provision calculator from PO and GRN data, prepayment schedule, close checklist tracker |
+| [**Bank Reconciliation Automation**](https://github.com/premsagarrh-finhub/bank-reconciliation-automation) | Python script that matches bank vs ledger (exact, amount+date window, fuzzy reference), outputs exceptions report |
+| [**FP&A Power BI Dashboard**](https://github.com/premsagarrh-finhub/fpa-powerbi-dashboard) | Budget vs actual, rolling forecast and variance drill-down on synthetic data, with DAX measures documented |
+| [**13-Week Cash Flow Forecast**](https://github.com/premsagarrh-finhub/13-week-cash-flow) | Receipts and payments forecast with AR/AP ageing drivers and covenant headroom |
+| [**AI Variance Commentary**](https://github.com/premsagarrh-finhub/ai-variance-commentary) | Turns a budget vs actual table into first-draft management commentary, with a reconciliation check so no figure is invented |
 -->
 
 ---
@@ -51,15 +43,13 @@ I build the models, dashboards and automations that sit behind month-end, foreca
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![VBA](https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=microsoft&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-<!-- Only keep Python / SQL badges once you have at least one repo using them. -->
+<!-- Add Python / SQL badges once a repo uses them. -->
 
 ---
 
