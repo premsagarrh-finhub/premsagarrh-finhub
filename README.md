@@ -27,10 +27,10 @@ I build the models, dashboards and automations that sit behind month-end, foreca
 |---|---|
 | [**Cohort Unit Economics & Scenario Model**](https://github.com/premsagarrh-finhub/cohort-unit-economics-model) | Feasibility model: 3 scenarios, CM1→CM3→EBITDA waterfall, cash flow, sensitivity grid, plus a stress test (6 shocks + combined downside) and a payback reduction strategy that cuts cash payback by 51%. Built from a real investment case I modelled for a new business line. |
 | [**Month-End Close Toolkit**](https://github.com/premsagarrh-finhub/month-end-close-toolkit) | 5-day close in Excel + Python: close checklist, GRNI and recurring OpEx accruals with 5 automated exception tests, prepayment release, upload-ready journals and balance sheet recs. Excel and Python agree to the penny (£52.2k accrual, 9 exceptions flagged). |
+| [**FP&A Performance Dashboard**](https://github.com/premsagarrh-finhub/fpa-performance-dashboard) · [▶ live](https://premsagarrh-finhub.github.io/fpa-performance-dashboard/) | Monthly management dashboard: actual vs budget vs PY, 11+1 forecast, EBITDA bridge, P&L variance, regional and unit economics, with auto-written key messages. Live web version plus a Power BI kit (star schema, 43 DAX measures, Power Query). |
 
 <!-- COMING NEXT: move each row up into the table above once the repo is live
 | [**Bank Reconciliation Automation**](https://github.com/premsagarrh-finhub/bank-reconciliation-automation) | Python script that matches bank vs ledger (exact, amount+date window, fuzzy reference), outputs exceptions report |
-| [**FP&A Power BI Dashboard**](https://github.com/premsagarrh-finhub/fpa-powerbi-dashboard) | Budget vs actual, rolling forecast and variance drill-down on synthetic data, with DAX measures documented |
 | [**13-Week Cash Flow Forecast**](https://github.com/premsagarrh-finhub/13-week-cash-flow) | Receipts and payments forecast with AR/AP ageing drivers and covenant headroom |
 | [**AI Variance Commentary**](https://github.com/premsagarrh-finhub/ai-variance-commentary) | Turns a budget vs actual table into first-draft management commentary, with a reconciliation check so no figure is invented |
 -->
@@ -42,6 +42,7 @@ I build the models, dashboards and automations that sit behind month-end, foreca
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![VBA](https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
