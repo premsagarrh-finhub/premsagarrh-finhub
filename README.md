@@ -25,15 +25,11 @@ I build the models, dashboards and automations that sit behind month-end, foreca
 
 | Project | What it shows |
 |---|---|
+| [**Finance Ops Automation: end-to-end month-end close**](https://github.com/premsagarrh-finhub/finance-ops-automation) · [▶ live](https://premsagarrh-finhub.github.io/finance-ops-automation/) | Five connected automations: invoice capture + three-way match + ML GL coding, 11 payment-fraud controls (blocked £19.9k of duplicates and a fake supplier), cash application and risk-ranked collections, a bank rec with £0.00 difference and 12 journals, and flux commentary where every number is fact-checked. Ties to the penny to my cash model; tested against planted errors (21/21 caught) with CI. |
 | [**Cohort Unit Economics & Scenario Model**](https://github.com/premsagarrh-finhub/cohort-unit-economics-model) | Feasibility model: 3 scenarios, CM1→CM3→EBITDA waterfall, cash flow, sensitivity grid, plus a stress test (6 shocks + combined downside) and a payback reduction strategy that cuts cash payback by 51%. Built from a real investment case I modelled for a new business line. |
 | [**Month-End Close Toolkit**](https://github.com/premsagarrh-finhub/month-end-close-toolkit) | 5-day close in Excel + Python: close checklist, GRNI and recurring OpEx accruals with 5 automated exception tests, prepayment release, upload-ready journals and balance sheet recs. Excel and Python agree to the penny (£52.2k accrual, 9 exceptions flagged). |
 | [**FP&A Performance Dashboard**](https://github.com/premsagarrh-finhub/fpa-performance-dashboard) · [▶ live](https://premsagarrh-finhub.github.io/fpa-performance-dashboard/) | Monthly management dashboard: actual vs budget vs PY, 11+1 forecast, EBITDA bridge, P&L variance, regional and unit economics, with auto-written key messages. Live web version plus a Power BI kit (star schema, 43 DAX measures, Power Query). |
 | [**Startup Cash, Runway & Working Capital**](https://github.com/premsagarrh-finhub/startup-cash-runway-dashboard) · [▶ live](https://premsagarrh-finhub.github.io/startup-cash-runway-dashboard/) | CFO cash pack for a SaaS start-up: runway and burn under 3 scenarios, raise-by date, 13-week cash flow that ties to the monthly forecast, AR ageing and collections, SaaS metrics (NRR, burn multiple, CAC payback), live CFO levers and a one-page investor update. Python driver model plus a Power BI kit (47 DAX measures). |
-
-<!-- COMING NEXT: move each row up into the table above once the repo is live
-| [**Bank Reconciliation Automation**](https://github.com/premsagarrh-finhub/bank-reconciliation-automation) | Python script that matches bank vs ledger (exact, amount+date window, fuzzy reference), outputs exceptions report |
-| [**AI Variance Commentary**](https://github.com/premsagarrh-finhub/ai-variance-commentary) | Turns a budget vs actual table into first-draft management commentary, with a reconciliation check so no figure is invented |
--->
 
 ---
 
